@@ -1,0 +1,101 @@
+﻿.profile-inputs {
+    padding:20px;
+    height:auto;
+    background-color:white;
+    text-align:center;
+}
+
+.profile-nav {
+    padding:20px;
+    height:auto;
+    text-align:center;
+}
+
+    .profile-nav a {
+        padding-top: 10px;
+        padding-bottom: 10px;
+        display: block;
+        cursor: pointer;
+    }
+
+    .profile-nav .current:after {
+        content: ' \2770';
+    }
+
+.profile-inputs h1 {
+    font-size:20px;
+    padding-bottom:30px;
+}
+
+.modal {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 19;
+    display: none;
+}
+
+.email-updated {
+    padding:40px;
+    position:fixed;
+    left:25%;
+    top:25%;
+    height:auto;
+    width:50%;
+    background-color:var(--light-blue);
+    border:1px solid var(--light-blue);
+    z-index:20;
+}
+
+.password-updated {
+    padding: 40px;
+    position: fixed;
+    left: 25%;
+    top: 25%;
+    height: auto;
+    width: 50%;
+    background-color: var(--light-blue);
+    border: 1px solid var(--light-blue);
+    z-index: 20;
+}
+
+.password-updated p {
+}
+
+.password-updated h1 {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.email-updated p {
+
+}
+
+.email-updated h1 {
+    text-align:center;
+    padding-bottom:20px;
+}
+
+.nykant-logo {
+    font-size:25px;
+}
+
+.logo-link {
+    position: relative;
+    padding-top:20px;
+    width:150px;
+}
+
+#logo {
+    background-image: url('../images/Nykant-Logo-Finish.png');
+    background-size: contain;
+    display: block;
+    width: 150px;
+    height: 80px;
+    transition: all 0.3s;
+}
+
+    #logo:hover {
+        background-image: url('../images/Nykant-Logo-Finish-blue.png');
+    }

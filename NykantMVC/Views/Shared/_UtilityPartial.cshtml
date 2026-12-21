@@ -1,0 +1,23 @@
+﻿@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+@{
+    var routevalues = Context.Request.RouteValues;
+    var controller = routevalues["controller"];
+    var action = routevalues["action"];
+}
+
+<div class="utility">
+    <form method="post" asp-controller="Home" asp-action="UpdateCulture" asp-route-redirectController="@controller" asp-route-redirectAction="@action">
+        @Html.AntiForgeryToken()
+        <div class="dropdown">
+            <button class="dropbtn" type="button" id="language-btn">
+                <img class="small-svg" src="~/lib/svg/globe.svg" />
+            </button>
+
+            <div class="dropdown-content">
+                @*<input name="culture" value="English" type="submit" />*@
+                <input name="culture" value="Dansk" type="submit" />
+            </div>
+        </div>
+    </form>
+</div>

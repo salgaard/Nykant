@@ -1,0 +1,10 @@
+﻿@model string
+    <script src="~/js/status-message.js" defer></script>
+@if (!String.IsNullOrEmpty(Model))
+{
+    var statusMessageClass = Model.StartsWith("Fejl") ? "danger" : "success";
+    <div id="status-alert" class="alert alert-@statusMessageClass alert-dismissible" role="alert">
+        <button id="status-close-button" type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        @Model
+    </div>
+}

@@ -1,0 +1,36 @@
+﻿@*@{
+    List<Order> list = ViewData.Model;
+    list.Reverse();
+}
+
+<h1 class="list-h1">Rest Ordrer</h1>
+<table class="my-list">
+    <tr class="no-hover">
+        <th>Id</th>
+        <th>Lavet</th>
+        <th>Forventet Levering</th>
+        <th>Status</th>
+        <th></th>
+    </tr>
+    @foreach (var order in list)
+    {
+        @if (order.IsBackOrder)
+        {
+            TimeSpan deliveryTimeSpan = order.EstimatedDelivery.Subtract(DateTime.Now);
+            <tr>
+                <td>@order.Id</td>
+                <td>@order.CreatedAt</td>
+                <td>@((int)deliveryTimeSpan.TotalDays) dage</td>
+                <td>@order.Status</td>
+                <td>
+                    @if (order.Status == Status.Pending)
+                    {
+                        <form method="post" data-ajax="true" data-ajax-method="post" data-ajax-update="#back-orders" data-ajax-complete="noop" data-ajax-begin="noop" data-ajax-failure="noop" data-ajax-success="noop" asp-controller="Order" asp-action="OrderInStorage" asp-route-orderId="@order.Id">
+                            <button type="submit">På Lager</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+    }
+</table>*@

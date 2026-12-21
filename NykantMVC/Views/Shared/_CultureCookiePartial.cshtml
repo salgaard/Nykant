@@ -1,0 +1,38 @@
+﻿@using Microsoft.Extensions.Configuration
+@using NykantMVC.Friends;
+@inject IConfiguration Configuration
+
+@{
+
+    var routevalues = Context.Request.RouteValues;
+    var controller = routevalues["controller"];
+    var action = routevalues["action"];
+    bool cookieExists = false;
+    try
+    {
+        cookieExists = HttpHelpers.CookieExists(Context.Request, "Culture");
+    }
+    catch (Exception e)
+    {
+        Console.WriteLine(e.Message);
+    }
+}
+
+@if (!cookieExists)
+{
+    <div class="culture-box">
+        <div class="culture-close">
+            <form method="post" asp-controller="Home" asp-action="UpdateCulture" asp-route-redirectController="@controller" asp-route-redirectAction="@action" asp-route-culture="Dansk">
+                @Html.AntiForgeryToken()
+                <button type="submit"><i class="fas fa-times"></i></button>
+            </form>
+        </div>
+        <div class="culture-cover">
+            <form method="post" asp-controller="Home" asp-action="UpdateCulture" asp-route-redirectController="@controller" asp-route-redirectAction="@action">
+                @*<input name="culture" value="English" type="submit" />*@
+                @Html.AntiForgeryToken()
+                <input name="culture" value="Dansk" type="submit" />
+            </form>
+        </div>
+    </div>
+}

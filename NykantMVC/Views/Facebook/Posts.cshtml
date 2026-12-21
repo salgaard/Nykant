@@ -1,0 +1,35 @@
+﻿@model Feed
+@{
+    ViewData["Title"] = "Posts";
+    ViewData["Description"] = "";
+}
+
+<link rel="stylesheet" href="https://static.nykant.dk/css/my-list.min.css" />
+
+<div id="fb-logincase" class="centered">
+    <h1 class="bottom-padding">You are not logged into facebook as the correct test user, please log in by pressing the botton below, using these credentials:</h1>
+    <p class="margin-bottom-10"><span class="bold-text">email: </span></p>
+    <p><span class="bold-text">password: </span></p>
+    <div class="fb-login-button" data-width="" data-size="small" data-button-type="login_with" data-layout="default" data-auto-logout-link="true" data-use-continue-as="false">
+        <fb:login-button scope="public_profile,email,pages_read_engagement,pages_show_list,pages_read_user_content" onlogin="checkLoginState();"></fb:login-button>
+    </div>
+</div>
+
+
+@*<div class="padding-50 center">
+        <h1>Insert Facebook Graph API Page Access Token</h1>
+        <form method="post" asp-controller="Facebook" asp-action="PostAccessToken">
+            <input type="text" name="accessToken" />
+        </form>
+    </div>*@
+
+
+
+<div class="my-row bottom-padding">
+    <div class="responsive-container center" id="posts_list">
+        <partial name="_PostsPartial" />
+    </div>
+</div>
+
+
+

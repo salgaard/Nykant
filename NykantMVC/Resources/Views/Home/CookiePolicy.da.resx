@@ -1,0 +1,241 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accept All Cookies" xml:space="preserve">
+    <value>Accepter Alle Cookies</value>
+  </data>
+  <data name="Android cookies" xml:space="preserve">
+    <value>Telefoner med Android styresystem</value>
+  </data>
+  <data name="Apple cookies" xml:space="preserve">
+    <value>iPhone, iPad og andet fra Apple</value>
+  </data>
+  <data name="Consent valid for: nykant.dk" xml:space="preserve">
+    <value>&lt;h3&gt;Dit cookie samtykke gælder for følgende domæner: nykant.dk&lt;/h3&gt;</value>
+  </data>
+  <data name="Cookie Policy" xml:space="preserve">
+    <value>&lt;h1&gt;Cookie Politik&lt;/h1&gt;</value>
+  </data>
+  <data name="CookiePolicy" xml:space="preserve">
+    <value>&lt;div&gt;
+&lt;h3&gt;Med EUs nye regler for informationsindhentning og beskyttelse af persondata, undrer mange sig måske over hvad "cookies" i virkeligeheden er. Her finder du lidt information om disse informationskapsler og hvordan Nykant bruger dem.&lt;/h3&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;Hvad er en cookie?&lt;/h1&gt;
+&lt;p&gt;En cookie er en lille tekst-fil, som vi gemmer på din computer for at kunne holde styr på, hvad der sker under dit besøg og for at kunne genkende computeren. En cookie indeholder kun tekst, er ikke et program og indeholder ikke virus.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;Hjemmesidens brug af cookies&lt;/h1&gt;
+&lt;p&gt;Cookies er nødvendige for at få hjemmesiden til at fungere. Cookies hjælper os desuden med at få overblik over dit besøg på hjemmesiden, så vi løbende kan optimere og målrette hjemmesiden til dine behov og interesser. Cookies husker f.eks., hvad du har lagt i din indkøbskurv, om du tidligere har besøgt siden, hvilket sprog, du gerne vil have vist på hjemmesiden og dine cookie preferencer. Helt overordnet anvendes cookies således som del af vores hjemmesides nødvendige funktioner for at give dig en god oplevelse. Her er oversigten over hjemmesidens brug af cookies:&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;Sådan afviser eller sletter du dine cookies&lt;/h1&gt;
+&lt;h2&gt;Afvisning af nogle cookies:&lt;/h2&gt;
+&lt;p class="pushed-text"&gt;Du kan afvise alle de cookies som ikke er nødvendige for vores hjemmesides funktionalitet eller nogle specifikke som du ikke vil tillade ved at klikke "Kun Nødvendige Cookies" eller på knappen "Instillinger" under titlen på nuværende side.&lt;/p&gt;
+
+&lt;h2&gt;Afvisning af alle cookies:&lt;/h2&gt;
+&lt;p class="pushed-text"&gt;Du kan altid afvise alle fremtidige cookies på din computer ved at ændre indstillingerne i din Internet-browser. Hvor du finder indstillingerne afhænger af, hvilken browser du anvender. Du skal dog være opmærksom på, at hvis du gør det, er der mange funktioner og services, du ikke kan bruge, fordi disse funktioner og services forudsætter, at hjemmesiden fungerer korrekt.&lt;/p&gt;
+
+&lt;p&gt;Du kan fravælge cookies fra Google Analytics &lt;a class="simple-link" href="https://tools.google.com/dlpage/gaoptout"&gt;her&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;Sletning af cookies:&lt;/h2&gt;
+&lt;p&gt;
+                Cookies som du tidligere har accepteret, kan efterfølgende slettes nemt:
+            &lt;/p&gt;
+            &lt;p class="pushed-text"&gt;
+                Du kan slette "ikke nødvendige cookies" fra vores hjemmeside ved at trykke på knappen "Kun Nødvendige Cookies" i topped af siden. Det vil kun slette cookies i den browser du bruge lige nu.
+            &lt;/p&gt;
+            &lt;h2&gt;Her er en liste over guides til hvordan man håndtere cookies, for alle de forskellige browsers.&lt;/h2&gt;
+            &lt;div class="cookie-help-links pushed-text"&gt;
+
+                &lt;a class="simple-link" href="http://windows.microsoft.com/da-dk/internet-explorer/delete-manage-cookies#ie=ie-11"&gt;Internet Explorer&lt;/a&gt;
+                &lt;a class="simple-link" href="https://support.mozilla.org/da/kb/slet-cookies-fjerne-oplysninger-som-websteder-har-"&gt;Mozilla Firefox&lt;/a&gt;
+                &lt;a class="simple-link" href="https://support.google.com/chrome/answer/95647?hl=da"&gt;Google Chrome&lt;/a&gt;
+                &lt;a class="simple-link" href="https://www.opera.com/help/tutorials/security/cookies"&gt;Opera&lt;/a&gt;
+                &lt;a class="simple-link" href="https://support.apple.com/da-dk/HT1677"&gt;Safari&lt;/a&gt;
+                &lt;a class="simple-link" href="http://www.macromedia.com/support/documentation/en/flashplayer/help/settings_manager07.html"&gt;Flash cookies&lt;/a&gt;
+                &lt;a class="simple-link" href="https://support.apple.com/da-dk/HT1677"&gt;Apple cookies&lt;/a&gt;
+                &lt;a class="simple-link" href="http://timeread.hubpages.com/hub/How-to-delete-internet-cookies-on-your-Droid-or-any-Android-device"&gt;Android cookies&lt;/a&gt;
+                &lt;a class="simple-link" href="http://www.windowsphone.com/da-dk/how-to/wp7/web/changing-privacy-and-other-browser-settings"&gt;Phone Windows 7&lt;/a&gt;
+            &lt;/div&gt;
+&lt;/div&gt;</value>
+  </data>
+  <data name="Delete cookies" xml:space="preserve">
+    <value>&lt;p&gt;
+                Cookies som du tidligere har accepteret, kan efterfølgende slettes nemt:
+            &lt;/p&gt;
+            &lt;p class="pushed-text"&gt;
+                Du kan slette "ikke nødvendige cookies" fra vores hjemmeside ved at trykke på knappen "Kun Nødvendige Cookies" i topped af siden. Det vil kun slette cookies i den browser du bruge lige nu.
+            &lt;/p&gt;</value>
+  </data>
+  <data name="Delete cookies sub header" xml:space="preserve">
+    <value>&lt;h2&gt;Sletning af cookies:&lt;/h2&gt;</value>
+  </data>
+  <data name="Deny all cookies" xml:space="preserve">
+    <value>&lt;p class="pushed-text"&gt;Du kan altid afvise alle fremtidige cookies på din computer ved at ændre indstillingerne i din Internet-browser. Hvor du finder indstillingerne afhænger af, hvilken browser du anvender. Du skal dog være opmærksom på, at hvis du gør det, er der mange funktioner og services, du ikke kan bruge, fordi disse funktioner og services forudsætter, at hjemmesiden fungerer korrekt.&lt;/p&gt;</value>
+  </data>
+  <data name="Deny all cookies sub header" xml:space="preserve">
+    <value>&lt;h2&gt;Afvisning af alle cookies:&lt;/h2&gt;</value>
+  </data>
+  <data name="Deny cookies" xml:space="preserve">
+    <value>&lt;p class="pushed-text"&gt;Du kan afvise alle de cookies som ikke er nødvendige for vores hjemmesides funktionalitet eller nogle specifikke som du ikke vil tillade ved at klikke "Kun Nødvendige Cookies" eller på knappen "Instillinger" under titlen på nuværende side.&lt;/p&gt;</value>
+  </data>
+  <data name="Deny cookies sub header" xml:space="preserve">
+    <value>&lt;h2&gt;Afvisning af nogle cookies:&lt;/h2&gt;</value>
+  </data>
+  <data name="Deny GA cookies" xml:space="preserve">
+    <value>&lt;p&gt;Du kan fravælge cookies fra Google Analytics &lt;a class="simple-link" href="https://tools.google.com/dlpage/gaoptout"&gt;her&lt;/a&gt;.&lt;/p&gt;</value>
+  </data>
+  <data name="Flash cookies" xml:space="preserve">
+    <value>Flash cookies (alle browsere)</value>
+  </data>
+  <data name="How to deny or delete cookies main header" xml:space="preserve">
+    <value>&lt;h1&gt;Sådan afviser eller sletter du dine cookies&lt;/h1&gt;</value>
+  </data>
+  <data name="Only Essential Cookies" xml:space="preserve">
+    <value>Kun Nødvendige Cookies</value>
+  </data>
+  <data name="Phone Windows 7" xml:space="preserve">
+    <value>Telefoner med Windows 7</value>
+  </data>
+  <data name="Questions?" xml:space="preserve">
+    <value>&lt;h1&gt;Har du spørgsmål?&lt;/h1&gt;
+            &lt;p&gt;Har du kommentarer eller spørgsmål i forbindelse med vores information og/eller behandling af personlige oplysninger, er du velkommen til at kontakte os &lt;a class="simple-link" href="https://nykant.dk/home/contact"&gt;her&lt;/a&gt;.&lt;/p&gt;</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Instillinger</value>
+  </data>
+  <data name="Top Info" xml:space="preserve">
+    <value>&lt;h3&gt;Med EUs nye regler for informationsindhentning og beskyttelse af persondata, undrer mange sig måske over hvad "cookies" i virkeligeheden er. Her finder du lidt information om disse informationskapsler og hvordan Nykant bruger dem.&lt;/h3&gt;</value>
+  </data>
+  <data name="Use of cookies" xml:space="preserve">
+    <value>&lt;p&gt;Cookies er nødvendige for at få hjemmesiden til at fungere. Cookies hjælper os desuden med at få overblik over dit besøg på hjemmesiden, så vi løbende kan optimere og målrette hjemmesiden til dine behov og interesser. Cookies husker f.eks., hvad du har lagt i din indkøbskurv, om du tidligere har besøgt siden, hvilket sprog, du gerne vil have vist på hjemmesiden og dine cookie preferencer. Helt overordnet anvendes cookies således som del af vores hjemmesides nødvendige funktioner for at give dig en god oplevelse. Her er oversigten over hjemmesidens brug af cookies:&lt;/p&gt;</value>
+  </data>
+  <data name="Use of cookies header" xml:space="preserve">
+    <value>&lt;h1&gt;Hjemmesidens brug af cookies&lt;/h1&gt;</value>
+  </data>
+  <data name="What a cookie is" xml:space="preserve">
+    <value>&lt;p&gt;En cookie er en lille tekst-fil, som vi gemmer på din computer for at kunne holde styr på, hvad der sker under dit besøg og for at kunne genkende computeren. En cookie indeholder kun tekst, er ikke et program og indeholder ikke virus.&lt;/p&gt;</value>
+  </data>
+  <data name="What is a cookie?" xml:space="preserve">
+    <value>&lt;h1&gt;Hvad er en cookie?&lt;/h1&gt;</value>
+  </data>
+</root>

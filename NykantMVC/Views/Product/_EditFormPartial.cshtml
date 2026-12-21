@@ -1,0 +1,177 @@
+﻿@model Product
+
+
+<h1 class="center big-text">@Model.Name</h1>
+<form class="my-form" method="post" data-ajax="true" data-ajax-method="post" data-ajax-update="#edit-form-container" data-ajax-complete="noop" data-ajax-begin="edit_begin" data-ajax-failure="edit_failure" data-ajax-success="edit_success" asp-controller="Product" asp-action="Edit">
+    <div class="col-10 center">
+        <div class="col-6 left">
+            <div class="col-10 center my-form-split">
+                <div>
+                    <label asp-for="@Model.Id"></label>
+                    <input asp-for="@Model.Id" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Name"></label>
+                    <input asp-for="@Model.Name" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.UrlName"></label>
+                    <input asp-for="@Model.UrlName" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Title"></label>
+                    <input asp-for="@Model.Title" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Description"></label>
+                    <input asp-for="@Model.Description" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Amount"></label>
+                    <input asp-for="@Model.Amount" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Price"></label>
+                    <input asp-for="@Model.Price" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Discount"></label>
+                    <input asp-for="@Model.Discount" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Number"></label>
+                    <input asp-for="@Model.Number" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Size"></label>
+                    <input asp-for="@Model.Size" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.WeightInKg"></label>
+                    <input asp-for="@Model.WeightInKg" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.EColor"></label>
+                    <input asp-for="@Model.EColor" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.RestId"></label>
+                    <input asp-for="@Model.RestId" />
+                </div>
+
+                                <div>
+                    <label asp-for="@Model.MetaTitle"></label>
+                    <input asp-for="@Model.MetaTitle" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.MetaDescription"></label>
+                    <input asp-for="@Model.MetaDescription" />
+                </div>
+
+            </div>
+        </div>
+        <div class="col-6 left">
+            <div class="col-10 center my-form-split">
+                <div>
+                    <label asp-for="@Model.Oil"></label>
+                    <input asp-for="@Model.Oil" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Alt"></label>
+                    <input asp-for="@Model.Alt" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.CategoryId"></label>
+                    <input asp-for="@Model.CategoryId" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.ExpectedDelivery"></label>
+                    <input asp-for="@Model.ExpectedDelivery" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.GalleryImage1"></label>
+                    <input asp-for="@Model.GalleryImage1" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.GalleryImage2"></label>
+                    <input asp-for="@Model.GalleryImage2" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Length"></label>
+                    <input asp-for="@Model.Length" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Materials"></label>
+                    <input asp-for="@Model.Materials" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Package"></label>
+                    <input asp-for="@Model.Package" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Note"></label>
+                    <input asp-for="@Model.Note" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Pieces"></label>
+                    <input asp-for="@Model.Pieces" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.Path"></label>
+                    <input asp-for="@Model.Path" />
+                </div>
+
+                <div>
+                    <label asp-for="@Model.AssemblyPath"></label>
+                    <input asp-for="@Model.AssemblyPath" />
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="center">
+        <button id="edit-button" class="button" type="submit">
+            <div id="edit-error" class="loading-error">
+                <i class="fas fa-times"></i>
+            </div>
+            <div id="edit-spinner" class="hidden">
+                <div class="lds-ring"><div></div><div></div><div></div><div></div></div>
+            </div>
+            <div class="loading-check-sign" id="edit-check-sign">
+                <i class="fa fa-check" aria-hidden="true"></i>
+            </div>
+            <div id="edit-text">Edit</div>
+        </button> @*style=border-radius="0"????*@
+    </div>
+
+</form>
+
+
+
+

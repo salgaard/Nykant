@@ -1,0 +1,125 @@
+﻿<!--
+@model RegisterModel
+@{
+    ViewData["Title"] = "Registrer";
+    ViewData["Description"] = "Registrer ny bruger på Nykant.";
+}
+
+<script src="~/js/register.js" defer></script>
+
+<div class="modal" id="register-modal">
+    <div id="register-complete">
+        <div id="register-complete-close">
+            <i class="fas fa-times"></i>
+        </div>
+        <p>En aktiverings-email er blevet sendt til den indtastede email addresse.</p>
+        <p>For at logge ind skal du trykke på linket deri.</p>
+        <a asp-action="Login" asp-controller="account" asp-route-redirectaction="@Model.RedirectAction" asp-route-redirectcontroller="@Model.RedirectController">
+            <div class="button">
+                <p>Log ind</p>
+            </div>
+        </a>
+    </div>
+</div>
+
+<div class="fullscreen background-lightgrey top-side-padding">
+    <div class="responsive-container">
+        <div class="responsive-form">
+            <form id="register-form" method="post" data-ajax="true" data-ajax-method="post" data-ajax-success="register_complete" data-ajax-failure="register_failed" data-ajax-complete="noop" data-ajax-begin="noop">
+                <div class="row top-padding">
+
+                    <div class="register-form">
+                        <div class="header">REGISTRER</div>
+                        <div class="inputstyle">
+                            <input required asp-for="Input.Email" />
+                            <label asp-for="Input.Email"></label>
+                            <span asp-validation-for="Input.Email"></span>
+                            <div class="underline"></div>
+                        </div>
+                        <div class="inputstyle">
+                            <input required asp-for="Input.Password" />
+                            <label asp-for="Input.Password"></label>
+                            <span asp-validation-for="Input.Password"></span>
+                            <div class="underline"></div>
+                        </div>
+                        <div class="inputstyle">
+                            <input required asp-for="Input.ConfirmPassword" />
+                            <label asp-for="Input.ConfirmPassword"></label>
+                            <span asp-validation-for="Input.ConfirmPassword"></span>
+                            <div class="underline"></div>
+                        </div>
+                        <div class="gdpr-accept">
+                            <label class="checkbox">
+                                <input id="privacy-policy-consent" value="false" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                            <input required type="hidden" id="privacy-policy-input" asp-for="@Model.Input.AcceptPrivacyPolicy" />
+                            <span class="checkbox-validation" id="register-validation">Du skal skrive under før du må registrere.</span>
+                            <p>for at registrere skal du skrive under på at du har læst og accepterer vores <a class="simple-link" href="https://nykant.dk/nykant/privacypolicy">håndtering af persondata</a> ved at klikke på den sorte box.</p>
+                        </div>
+                        <div class="error-div" id="register-error-div">
+                            <p id="register-error-text"></p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="row">
+                    <div class="col-4 right top-side-padding">
+                        <button id="register-button" class="button" type="submit" disabled>Registrer</button>
+                    </div>
+                    <a class="col-4 left top-side-padding" href="@Model.BasePath/@Model.RedirectController/@Model.RedirectAction">
+                        <div class="button">
+                            <p>Tilbage</p>
+                        </div>
+                    </a>
+                    <a class="col-4 left top-side-padding" asp-action="Login" asp-controller="account" asp-route-redirectaction="@Model.RedirectAction" asp-route-redirectcontroller="@Model.RedirectController">
+                        <div class="button">
+                            <p>Log ind</p>
+                        </div>
+                    </a>
+                </div>
+            </form>
+        </div>-->
+        @*<div class="row top-side-padding">
+                <div class="responsive-form">
+                    <div class="external-login">
+                        <section>
+                            <div class="header">Brug en tredjepart til registrering</div>
+                            <hr />
+                            @{
+                                if ((Model.ExternalLogins?.Count ?? 0) == 0)
+                                {
+                                    <div>
+                                        <p>
+                                            There are no external authentication services configured. See <a href="https://go.microsoft.com/fwlink/?LinkID=532715">this article</a>
+                                            for details on setting up this ASP.NET application to support logging in via external services.
+                                        </p>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <form id="external-account" asp-page="./ExternalLogin" asp-route-returnUrl="@Model.ReturnUrl" method="post" class="form-horizontal">
+                                        <div>
+                                            <p>
+                                                @foreach (var provider in Model.ExternalLogins)
+                                                {
+                                                    <button type="submit" class="btn btn-primary" name="provider" value="@provider.Name" title="Log in using your @provider.DisplayName account">@provider.DisplayName</button>
+                                                }
+                                            </p>
+                                        </div>
+                                    </form>
+                                }
+                            }
+                        </section>
+                    </div>
+                </div>
+            </div>*@
+
+    <!--</div>
+</div>
+
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}-->

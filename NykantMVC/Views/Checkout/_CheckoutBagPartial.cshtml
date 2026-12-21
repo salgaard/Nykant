@@ -1,0 +1,49 @@
+﻿
+@model CheckoutVM
+
+<div class="sidebar-container col-4 right">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h1>Ordreopsummering</h1>
+        </div>
+        <div class="sidebar-items">
+            @foreach (var item in Model.Checkout.BagItems)
+            {
+                <a asp-controller="Product" asp-action="Details" asp-route-urlname="@item.Product.UrlName" asp-route-category="@item.Product.Category.Name">
+                    <div class="sidebar-item">
+                        <div class="width-30">
+                            <img src="@item.Product.GalleryImage1" />
+                        </div>
+                        @if (item.Product.Length != null)
+                        {
+                            <p class="width-50">@item.Product.Name <br /> @item.Product.Length <br /> @item.Product.Oil</p>
+                        }
+                        else
+                        {
+                            <p class="width-50"> @item.Product.Name <br /> @item.Product.Oil</p>
+                        }
+
+                        <p class="width-20">@item.Quantity stk. <br /> kr. @item.TotalPrice</p>
+                    </div>
+                </a>
+            }
+        <div class="checkout-price">
+            <p>Fragt:</p><span>Gratis</span>
+            <p>Rabat:</p><span>kr. @Model.Checkout.Discount</span>
+            <p>Momsgrundlag:</p><span>kr. @Model.Checkout.TaxlessPrice</span>
+            <p>Momsbeløb(25%):</p><span>kr. @Model.Checkout.Taxes</span>
+            <p>Totalbeløb:</p><span>kr. @Model.Checkout.TotalPrice</span>
+        </div>
+            <div class="checkout-delivery">
+                <p>Leveringsmetode:</p><p>@ViewBag.DeliveryType</p>
+            </div>
+            @*<a asp-controller="Checkout" asp-action="CancelCheckout">
+            <div class="button">
+                @localizer["Fortryd Ordre"]
+            </div>
+        </a>*@
+
+        </div>
+    </div>
+
+</div>

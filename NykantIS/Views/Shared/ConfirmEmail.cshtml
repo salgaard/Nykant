@@ -1,0 +1,15 @@
+﻿
+@model UrlEmailModel
+
+@{
+    Layout = "_EmailLayout";
+    ViewData["EmailTitle"] = "Konto bekræftelse";
+}
+
+<p>
+    Tryk på nedenstående link, for at bekræfte din konto på Nykant.dk.
+</p>
+
+<br />
+
+@await Html.PartialAsync("EmailButton", new EmailButtonViewModel("Bekræft Konto", Model.Url))

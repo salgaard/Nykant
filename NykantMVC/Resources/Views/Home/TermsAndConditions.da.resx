@@ -1,0 +1,305 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Changes" xml:space="preserve">
+    <value>&lt;div&gt;
+            &lt;h1&gt;9. Ændring af vilkår&lt;/h1&gt;
+            &lt;p&gt;Ændrer vi vores vilkår, samtykker og politikker, og har det væsentlig betydning for dig og dine købte ydelser, orienterer vi dig via e-mail. Du kan altid se de gældende vilkår på vores hjemmeside.&lt;/p&gt;
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Complaints" xml:space="preserve">
+    <value>&lt;div&gt;
+            &lt;h1&gt;6. Reklamationer&lt;/h1&gt;
+&lt;p&gt; Hvis der mod forventning skulle være problemer med et produkt, så ordner vi det uden
+                             omkostninger for jer.&lt;/p&gt;
+                            
+&lt;p class=pushed-text&gt;- Send en email med ordre nummer.&lt;/p&gt;
+&lt;p class=pushed-text&gt;- Beskrivelse af reklamationen.&lt;/p&gt;
+&lt;p class=pushed-text&gt;- Billeder af problemet.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Delivery" xml:space="preserve">
+    <value>&lt;div&gt;&lt;h1&gt;4. Levering&lt;/h1&gt;
+            &lt;p&gt;Vi har gratis levering uanset mængden.&lt;/p&gt;
+&lt;p&gt;Varer over 20 kg. kan kun tilbydes leveret på hjemmeadressen via DKI Pallegods. Varer under 20 kg. leveres med GLS&lt;/p&gt;
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>&lt;div&gt;
+            &lt;h1&gt;8. Tvister&lt;/h1&gt;
+            &lt;p&gt;Hvis du er utilfreds med Nykants håndtering af en reklamation eller andet, skal du først forsøge at løse tvisten direkte med os. Såfremt dette ikke lykkes, kan du indbringe sagen for Nævnenes Hus på &lt;a class="simple-link" href="https://www.naevneneshus.dk"&gt;www.naevneneshus.dk&lt;/a&gt; og herefter Forbrugerklagenævnet eller gøre brug af Europa-Kommissionens online klageportal ("ODR"). Alle tvister skal afgøres i henhold til dansk ret. Såfremt sagen indbringes for domstolene, skal den afgøres ved dit hjemting, dvs. i nærheden af, hvor du bor.&lt;/p&gt;
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Online sale" xml:space="preserve">
+    <value>&lt;h1&gt;2. Online-handel&lt;/h1&gt;
+            &lt;p&gt;
+                Nedenfor følger en beskrivelse af købsprocessen, så du altid kan føle dig tryg, når du handler på hjemmesiden.
+            &lt;/p&gt;</value>
+  </data>
+  <data name="Payment" xml:space="preserve">
+    <value>&lt;div&gt;
+            &lt;h1&gt;3. Betaling&lt;/h1&gt;
+            &lt;p&gt;Nykant bruger Stripe(PCI service provider/betalingstjenesteudbyder) til at håndtere betalingen og betalingsoplysningerne. &lt;/p&gt;
+            &lt;p&gt;Alle priser er i danske kroner og inkl. moms.&lt;/p&gt;
+
+&lt;p&gt;En samlet pris vil fremgå ved bestilling og af ordrebekræftelsen.&lt;/p&gt;
+            &lt;p&gt;Levering er gratis.&lt;/p&gt;
+            &lt;p&gt;Du kan vælge mellem de betalingsmåder, som vi tilbyder i købsprocessen. &lt;/p&gt;
+            &lt;p&gt;Beløb hæves først når du modtager en faktura, hvilket du først vil gøre når dine varer er sendt fra lageret .&lt;/p&gt;
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Personal Info" xml:space="preserve">
+    <value>&lt;div&gt;
+            &lt;h1&gt;7. Personoplysninger&lt;/h1&gt;
+            &lt;p&gt;Nykants databeskyttelsespolitik kan læses &lt;a class="simple-link" href="https://nykant.dk/home/privacypolicy"&gt;her&lt;/a&gt;.&lt;/p&gt;
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Regret" xml:space="preserve">
+    <value>&lt;div&gt; 
+            &lt;h1&gt;5. Fortrydelsesret/Returret&lt;/h1&gt;
+&lt;p &gt;Ved returnering sendes en mail til os, hvor efter i vil modtage en returlabel, og varen 
+afleveres i pakkeshop.&lt;/p&gt;
+&lt;p &gt;Alle varer kan returneres, men skal være i original emballage og returneres igennem pakkeshop.&lt;/p&gt;
+&lt;p &gt;Nykant vil tilbagebetale prisen for produktet som returneres, som prisen er i fakturaen. Kunden skal selv betale fragtomkostningerne.&lt;/p&gt;
+
+                            
+
+
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Terms And Conditions" xml:space="preserve">
+    <value>&lt;h1&gt;Salgs- og leveringsbetingelser&lt;/h1&gt;</value>
+  </data>
+  <data name="TermsAndConditions" xml:space="preserve">
+    <value>&lt;div&gt;
+&lt;h1&gt;1. Anvendelse&lt;/h1&gt;
+            &lt;p&gt;
+                Disse salgsbetingelser gælder altid, når du som forbruger handler på nykant.dk.
+                Nykant.dk er en handelsplatform, hvor du som forbruger kan købe varer direkte fra Nykant.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Alle produkter som sælges på nykant.dk, er originale produkter, designet og produceret af Nykant Aps.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Disse vilkår og betingelser udgør sammen med ordrebekræftelsen, det samlede aftalegrundlag for dit køb.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Ved bestilling af varer via Nykants handelsplatform bekræfter du, at du ikke køber varer med henblik på videresalg.
+            &lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;h1&gt;
+                2. Din bestilling
+            &lt;/h1&gt;
+            &lt;p&gt;
+                Nykant forbeholder sig retten til at kunne annulere ordren, indtil du har modtaget en faktura og varerne er sendt fra lageret. Den ret forbeholder Nykant sig i tilfælde af prisfejl, trykfejl, tekniske problemer, leveringssvigt, force majeure, hvis varen ikke kan komme på lager og lignende situationer.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Force majeure foreligger, når korrekt opfyldelse af aftalevilkårene er umulig, og dette skyldes ekstraordinære omstændigheder, som leverandøren ikke kunne afbøde og ikke burde have forudset f.eks. krig, usædvanlige naturbegivenheder, brand, strejker, lockouts og pandemi.
+
+            &lt;/p&gt;
+            &lt;p&gt;
+                Når du har afgivet en bestilling via hjemmesiden, vil Nykants system sende dig en ordre bekræftelse. Du bør læse ordrebekræftelsen nøje igennem og tjekke, at den stemmer overens med bestillingen.
+            &lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+            &lt;h1&gt;3. Betaling&lt;/h1&gt;
+            &lt;p&gt;Nykant bruger Stripe(PCI service provider/betalingstjenesteudbyder) til at håndtere betalingen og betalingsoplysningerne. &lt;/p&gt;
+            &lt;p&gt;Alle priser er i danske kroner og inkl. moms.&lt;/p&gt;
+
+&lt;p&gt;En samlet pris vil fremgå ved bestilling og af ordrebekræftelsen.&lt;/p&gt;
+            &lt;p&gt;Levering er gratis.&lt;/p&gt;
+            &lt;p&gt;Du kan vælge mellem de betalingsmåder, som vi tilbyder i købsprocessen. &lt;/p&gt;
+            &lt;p&gt;Beløb hæves først når du modtager en faktura, hvilket du først vil gøre når dine varer er sendt fra lageret .&lt;/p&gt;
+        &lt;/div&gt;
+&lt;div&gt;&lt;h1&gt;4. Levering&lt;/h1&gt;
+            &lt;p&gt;Vi har gratis levering uanset mængden.&lt;/p&gt;
+&lt;p&gt;Varer over 20 kg. kan kun tilbydes leveret på hjemmeadressen via DKI Pallegods. Varer under 20 kg. leveres med GLS&lt;/p&gt;
+        &lt;/div&gt;
+&lt;div&gt; 
+            &lt;h1&gt;5. Fortrydelsesret/Returret&lt;/h1&gt;
+&lt;p &gt;Ved returnering sendes en mail til os, hvor efter i vil modtage en returlabel, og varen 
+afleveres i pakkeshop.&lt;/p&gt;
+&lt;p &gt;Alle varer kan returneres, men skal være i original emballage og returneres igennem pakkeshop.&lt;/p&gt;
+&lt;p &gt;Nykant vil tilbagebetale prisen for produktet som returneres, som prisen er i fakturaen. Kunden skal selv betale fragtomkostningerne.&lt;/p&gt;
+        &lt;/div&gt;
+&lt;div&gt;
+            &lt;h1&gt;6. Reklamationer&lt;/h1&gt;
+&lt;p&gt; Hvis der mod forventning skulle være problemer med et produkt, så ordner vi det uden
+                             omkostninger for jer.&lt;/p&gt;
+                            
+&lt;p class=pushed-text&gt;- Send en email med ordre nummer.&lt;/p&gt;
+&lt;p class=pushed-text&gt;- Beskrivelse af reklamationen.&lt;/p&gt;
+&lt;p class=pushed-text&gt;- Billeder af problemet.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+        &lt;/div&gt;
+&lt;div&gt;
+            &lt;h1&gt;7. Personoplysninger&lt;/h1&gt;
+            &lt;p&gt;Nykants databeskyttelsespolitik kan læses &lt;a class="simple-link" href="https://nykant.dk/home/privacypolicy"&gt;her&lt;/a&gt;.&lt;/p&gt;
+        &lt;/div&gt;
+&lt;div&gt;
+            &lt;h1&gt;8. Tvister&lt;/h1&gt;
+            &lt;p&gt;Hvis du er utilfreds med Nykants håndtering af en reklamation eller andet, skal du først forsøge at løse tvisten direkte med os. Såfremt dette ikke lykkes, kan du indbringe sagen for Nævnenes Hus på &lt;a class="simple-link" href="https://www.naevneneshus.dk"&gt;www.naevneneshus.dk&lt;/a&gt; og herefter Forbrugerklagenævnet eller gøre brug af Europa-Kommissionens online klageportal ("ODR"). Alle tvister skal afgøres i henhold til dansk ret. Såfremt sagen indbringes for domstolene, skal den afgøres ved dit hjemting, dvs. i nærheden af, hvor du bor.&lt;/p&gt;
+        &lt;/div&gt;
+&lt;div&gt;
+            &lt;h1&gt;9. Ændring af vilkår&lt;/h1&gt;
+            &lt;p&gt;Ændrer vi vores vilkår, samtykker og politikker, og har det væsentlig betydning for dig og dine købte ydelser, orienterer vi dig via e-mail. Du kan altid se de gældende vilkår på vores hjemmeside.&lt;/p&gt;
+        &lt;/div&gt;</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>&lt;h1&gt;1. Anvendelse&lt;/h1&gt;
+            &lt;p&gt;
+                Disse salgsbetingelser gælder altid, når du som forbruger handler på nykant.dk.
+                Nykant.dk er en handelsplatform, hvor du som forbruger kan købe varer direkte fra Nykant.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Alle produkter som sælges på nykant.dk, er originale produkter, designet og produceret af Nykant Aps.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Disse vilkår og betingelser udgør sammen med ordrebekræftelsen, det samlede aftalegrundlag for dit køb.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Ved bestilling af varer via Nykants handelsplatform bekræfter du, at du ikke køber varer med henblik på videresalg.
+            &lt;/p&gt;</value>
+  </data>
+  <data name="Your orders" xml:space="preserve">
+    <value>&lt;h1&gt;
+                2. Din bestilling
+            &lt;/h1&gt;
+            &lt;p&gt;
+                Nykant forbeholder sig retten til at kunne annulere ordren, indtil du har modtaget en faktura og varerne er sendt fra lageret. Den ret forbeholder Nykant sig i tilfælde af prisfejl, trykfejl, tekniske problemer, leveringssvigt, force majeure, hvis varen ikke kan komme på lager og lignende situationer.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Force majeure foreligger, når korrekt opfyldelse af aftalevilkårene er umulig, og dette skyldes ekstraordinære omstændigheder, som leverandøren ikke kunne afbøde og ikke burde have forudset f.eks. krig, usædvanlige naturbegivenheder, brand, strejker, lockouts og pandemi.
+
+            &lt;/p&gt;
+            &lt;p&gt;
+                Når du har afgivet en bestilling via hjemmesiden, vil Nykants system sende dig en ordre bekræftelse. Du bør læse ordrebekræftelsen nøje igennem og tjekke, at den stemmer overens med bestillingen.
+            &lt;/p&gt;
+</value>
+    <comment>&lt;h2&gt;Ordre foretaget på nykant.dk er behandlet af:&lt;/h2&gt;
+            &lt;p&gt;
+                Nykant Aps&lt;br /&gt;
+                &lt;a class="simple-link" asp-action="contact"&gt;Tryk her for at kontakte os&lt;/a&gt;
+            &lt;/p&gt;</comment>
+  </data>
+</root>

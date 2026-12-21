@@ -1,0 +1,298 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Changes" xml:space="preserve">
+    <value>&lt;h1&gt;6. Ændringer&lt;/h1&gt;
+            &lt;p&gt;
+                Vi kan foretage ændringer af denne databeskyttelsespolitik, f.eks. som følge af ændringer i hjemmesidens opbygning eller funktionalitet. Hvis der er tale om væsentlige ændringer, informerer vi herom på hjemmesiden og/eller i et nyhedsbrev.
+            &lt;/p&gt;</value>
+  </data>
+  <data name="Deletion" xml:space="preserve">
+    <value>&lt;h1&gt;4. Sletning&lt;/h1&gt;
+            &lt;p&gt;
+                De personoplysninger som er knyttet til dine køb vil normalt blive slettet, når der ikke længere er behov for dem for at kunne besvare dine henvendelser, og reklamationsfristen for produktet er udløbet, medmindre vi har brug for at gemme oplysningerne i en længere periode for at opfylde andre legitime formål eller lovkrav, f.eks. i regnskabslovgivningen.
+            &lt;/p&gt;
+            &lt;p&gt;Personoplysninger, som vi behandler på grundlag af dit samtykke, slettes hvis du trækker dit samtykke tilbage.&lt;/p&gt;</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>&lt;h1&gt;1. Generelt&lt;/h1&gt;
+            &lt;p&gt;
+                Denne databeskyttelsespolitik gælder ved indsamling og brug af personoplysninger på nykant.dk. Den indeholder bl.a. oplysninger om, hvilke personoplysninger, der indsamles, hvad de bruges til, og hvilke rettigheder du har. Nykant Aps, er ansvarlig for behandlingen og kan kontaktes i tilfælde af spørgsmål.
+            &lt;/p&gt;</value>
+  </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Håndtering Af Persondata</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>&lt;div&gt;
+&lt;h1&gt;1. Generelt&lt;/h1&gt;
+            &lt;p&gt;
+                Denne databeskyttelsespolitik gælder ved indsamling og brug af personoplysninger på nykant.dk. Den indeholder bl.a. oplysninger om, hvilke personoplysninger, der indsamles, hvad de bruges til, og hvilke rettigheder du har. Nykant Aps, er ansvarlig for behandlingen og kan kontaktes i tilfælde af spørgsmål.
+            &lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;2. Hvilke oplysninger indsamler vi og hvorfor&lt;/h1&gt;
+            &lt;p&gt;
+                Nedenfor findes en oversigt over, hvilke personoplysninger vi indsamler om dig og formålet hermed. Vi har også beskrevet, hvad der efter vores mening udgør retsgrundlaget i de forskellige situationer:
+            &lt;/p&gt;
+            &lt;h2&gt;Ved køb af varer&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Ved køb af et af vores produkter registrerer vi dit navn, telefonnummer, email adresse, betalingsoplysninger, hvilke varer du køber og hvornår samt informationer om udlevering og leveringsadresse. Derudover vil vi også kunne behandle oplysninger om returneringer.&lt;/p&gt;
+            &lt;p&gt;Formålet med at registrere oplysningerne er at opfylde og administrere vores aftale med dig samt følge op på salget internt i organisationen.&lt;/p&gt;
+
+            &lt;h2&gt;Reklamationer: &lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Hvis du reklamerer over en vare, har vi brug for kontaktoplysninger for at kunne registrere reklamationen.&lt;/p&gt;
+            &lt;p&gt;
+                Formålet med at registrere de ovenstående oplysninger om dig, er, at vi skal kunne opfylde og administrere vores aftale med dig, om det gælder levering, skader eller returneringer.
+            &lt;/p&gt;
+
+            &lt;h2&gt;
+                Kundeservice:
+            &lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Afhængig af, hvad henvendelsen drejer sig om, og hvordan du kontakter os (via telefon eller email), skal vi vide, hvem du er, hvilket produkt du har købt og din adresse eller dit telefonnummer.&lt;/p&gt;
+
+
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;3. Brug af cookies mv.&lt;/h1&gt;
+            &lt;p&gt;
+                Vi gør brug af såkaldte cookies for at give vores brugere en bedre oplevelse på hjemmesiden. En cookie er en tekstfil, der lagres i din browser, når du besøger eller bevæger dig rundt på hjemmesiden.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Du kan vælge, at vi ikke må lægge sådanne cookies i din browser. De fleste browsere (Google Chrome, Firefox, Internet Explorer, Safari, Opera, etc.) er sat op til automatisk at acceptere cookies, men du kan selv ændre indstillingerne, så cookies ikke accepteres. Ulempen ved at deaktivere cookies i browseren er, at hjemmesiden så ikke vil fungere optimalt. Det skyldes, at formålet med de fleste af vores cookies er at sikre funktionaliteten, f.eks. sørger de for, hvad du har lagt i indkøbskurven, giver dig en god checkout oplevelse, husker din preference for sprog og dit cookie samtykke.
+            &lt;/p&gt;
+            &lt;p&gt;En fuldstændig oversigt over cookies generelt og hvilke cookies vi bruger, findes &lt;a class="simple-link" href="https://nykant.dk/home/cookiepolicy"&gt;her&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;4. Sletning&lt;/h1&gt;
+            &lt;p&gt;
+                De personoplysninger som er knyttet til dine køb vil normalt blive slettet, når der ikke længere er behov for dem for at kunne besvare dine henvendelser, og reklamationsfristen for produktet er udløbet, medmindre vi har brug for at gemme oplysningerne i en længere periode for at opfylde andre legitime formål eller lovkrav, f.eks. i regnskabslovgivningen.
+            &lt;/p&gt;
+            &lt;p&gt;Personoplysninger, som vi behandler på grundlag af dit samtykke, slettes hvis du trækker dit samtykke tilbage.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;5. Dine rettigheder&lt;/h1&gt;
+            &lt;p&gt;Her kan du se dine rettigheder, som du til enhver tid kan gøre gældende:&lt;/p&gt;
+            &lt;h2&gt;Tilbagetrækning af samtykke:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                Hvis du har givet samtykke til at modtage henvendelser fra os med tilbud på varer og tjenester, kan du når som helst trække dette samtykke tilbage. Vi har gjort det nemt for dig at takke nej til sådanne tilbud, hver gang du modtager en henvendelse fra os. Samtykke kan også trækkes tilbage ved at kontakte kundeservice.
+            &lt;/p&gt;
+            &lt;h2&gt;Anmodning om indsigt:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                Du har ret til at få indsigt i, hvilke personoplysninger vi har registreret om dig.
+            &lt;/p&gt;
+            &lt;h2&gt;Anmodning om berigtigelse eller sletning:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Du kan også bede os berigtige fejlagtige oplysninger om dig eller slette personoplysningerne helt. Vi vil så vidt muligt imødekomme en anmodning om sletning af personoplysninger, men vi kan ikke gøre dette, såfremt der er tungtvejende grunde til ikke at slette disse, f.eks. krav om, at vi skal opbevare oplysningerne til dokumentationsbrug.&lt;/p&gt;
+            &lt;h2&gt;Dataportabilitet:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                Du kan anmode om dataportabilitet, bl.a. for personoplysninger, som er afgivet med dit samtykke, eller som har været nødvendige for indgåelse af købsaftalen.
+            &lt;/p&gt;
+            &lt;h2&gt;For at udøve dine rettigheder:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                kan du kontakte os &lt;a class="simple-link" href="https://nykant.dk/home/contact"&gt;her&lt;/a&gt;. Din henvendelse vil blive besvaret hurtigst muligt og senest inden for 7 dage.
+            &lt;/p&gt;
+            &lt;p class="pushed-text"&gt;Vi beder dig bekræfte din identitet eller afgive yderligere oplysninger, før du kan håndhæve dine rettigheder over for os. Vi gør dette for at være sikre på, at vi kun giver adgang til personoplysningerne for dig - og ikke for én, som blot giver sig ud for at være dig.&lt;/p&gt;
+            &lt;h2&gt;Klage til tilsynsmyndigheden:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Hvis du er uenig i måden, som vi behandler dine personoplysninger på, kan du indsende en klage til Datatilsynet. Du kan finde nærmere information om din klageadgang på Datatilsynets hjemmeside: &lt;a class="simple-link" href="https://www.datatilsynet.dk"&gt;www.datatilsynet.dk&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;h1&gt;6. Ændringer&lt;/h1&gt;
+            &lt;p&gt;
+                Vi kan foretage ændringer af denne databeskyttelsespolitik, f.eks. som følge af ændringer i hjemmesidens opbygning eller funktionalitet. Hvis der er tale om væsentlige ændringer, informerer vi herom på hjemmesiden og/eller i et nyhedsbrev.
+            &lt;/p&gt;
+&lt;/div&gt;</value>
+  </data>
+  <data name="Use of cookies" xml:space="preserve">
+    <value>&lt;h1&gt;3. Brug af cookies mv.&lt;/h1&gt;
+            &lt;p&gt;
+                Vi gør brug af såkaldte cookies for at give vores brugere en bedre oplevelse på hjemmesiden. En cookie er en tekstfil, der lagres i din browser, når du besøger eller bevæger dig rundt på hjemmesiden.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Du kan vælge, at vi ikke må lægge sådanne cookies i din browser. De fleste browsere (Google Chrome, Firefox, Internet Explorer, Safari, Opera, etc.) er sat op til automatisk at acceptere cookies, men du kan selv ændre indstillingerne, så cookies ikke accepteres. Ulempen ved at deaktivere cookies i browseren er, at hjemmesiden så ikke vil fungere optimalt. Det skyldes, at formålet med de fleste af vores cookies er at sikre funktionaliteten, f.eks. sørger de for, hvad du har lagt i indkøbskurven, giver dig en god checkout oplevelse, husker din preference for sprog og dit cookie samtykke.
+            &lt;/p&gt;
+            &lt;p&gt;En fuldstændig oversigt over cookies generelt og hvilke cookies vi bruger, findes &lt;a class="simple-link" href="https://nykant.dk/home/cookiepolicy"&gt;her&lt;/a&gt;.&lt;/p&gt;</value>
+  </data>
+  <data name="What information do we collect and why?" xml:space="preserve">
+    <value>&lt;h1&gt;2. Hvilke oplysninger indsamler vi og hvorfor&lt;/h1&gt;
+            &lt;p&gt;
+                Nedenfor findes en oversigt over, hvilke personoplysninger vi indsamler om dig og formålet hermed. Vi har også beskrevet, hvad der efter vores mening udgør retsgrundlaget i de forskellige situationer:
+            &lt;/p&gt;
+            &lt;h2&gt;Ved køb af varer&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Ved køb af et af vores produkter registrerer vi dit navn, telefonnummer, email adresse, betalingsoplysninger, hvilke varer du køber og hvornår samt informationer om udlevering og leveringsadresse. Derudover vil vi også kunne behandle oplysninger om returneringer.&lt;/p&gt;
+            &lt;p&gt;Formålet med at registrere oplysningerne er at opfylde og administrere vores aftale med dig samt følge op på salget internt i organisationen.&lt;/p&gt;
+
+            &lt;h2&gt;Reklamationer: &lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Hvis du reklamerer over en vare, har vi brug for kontaktoplysninger for at kunne registrere reklamationen.&lt;/p&gt;
+            &lt;p&gt;
+                Formålet med at registrere de ovenstående oplysninger om dig, er, at vi skal kunne opfylde og administrere vores aftale med dig, om det gælder levering, skader eller returneringer.
+            &lt;/p&gt;
+
+            &lt;h2&gt;
+                Kundeservice:
+            &lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Afhængig af, hvad henvendelsen drejer sig om, og hvordan du kontakter os (via telefon eller email), skal vi vide, hvem du er, hvilket produkt du har købt og din adresse eller dit telefonnummer.&lt;/p&gt;
+
+</value>
+    <comment>&lt;p&gt;
+                Grundlaget for vores behandling af oplysningerne er aftalen med dig, jf. EU databeskyttelsesforordningens (General Data Protection Regulation eller "GDPR") artikel 6, b). Derudover er en del af behandlingen baseret på vores legitime behov for at kunne administrere salget på en hensigtsmæssig måde, jf. GDPR artikel 6, f), og vi har vurderet, at denne interesse vejer tungere end ulempen for dig.
+            &lt;/p&gt;
+
+            &lt;p&gt;Grundlaget for vores behandling af personoplysninger til de formål, der er nævnt ovenover, er købsaftalen med dig, og behandlingen anses for at være nødvendig for at opfylde vores forpligtelser af aftalen. I den grad at vi udfører en begrænset behandling af dine personoplysninger for at kunne følge op på salget internt i vores organisation og overfor dig, har vi vurderet, at vores interesse i at gøre dette, er større end ulempen for dig. For eventuelle krav som rettes mod os, vil vi også kunne indsamle dine personoplysninger i den grad, det er nødvendigt for at kunne opfylde eller forsvare vores retslige forpligtelser.&lt;/p&gt;
+
+            &lt;p&gt;
+                Afhængig af, hvad henvendelsen drejer sig om, er grundlaget for vores behandling af oplysningerne, aftalen med dig, jf. GDPR artikel 6, b) eller vores legitime interesse i at kunne håndtere din henvendelse på en hensigtsmæssig måde, jf. GDPR artikel 6, f). Såfremt grundlaget for behandlingen er begrundet i sidstnævnte, har vi vurderet, at vi har en legitim interesse i at behandle dine personoplysninger, så vi kan besvare dine spørgsmål bedst muligt, og at denne interesse vejer tungere end ulempen for dig, når du kontakter os og beder om denne service.
+            &lt;/p&gt;
+
+            &lt;h2&gt;Oprettelse af kundeprofil: &lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                Når du opretter en profil registrerer vi din email adresse.
+            &lt;/p&gt;
+            &lt;p&gt;Formålet med at registrere email ved oprettelse er, at bekræfte det er din email som bliver taget i brug.&lt;/p&gt;
+            &lt;p&gt;Grundlaget for vores behandling af oplysningerne er baseret på vores legitime behov for at oprette en bruger profil til dig, således du kan følge dine ordre eller se din ordrehistorik via nykant.dk på en hensigtsmæssig måde. Vi har vurderet, grundet en meget begrænset indsamling af dine personoplysninger, at denne interesse vejer tungere end ulempen for dig.&lt;/p&gt;</comment>
+  </data>
+  <data name="Your rights" xml:space="preserve">
+    <value>&lt;h1&gt;5. Dine rettigheder&lt;/h1&gt;
+            &lt;p&gt;Her kan du se dine rettigheder, som du til enhver tid kan gøre gældende:&lt;/p&gt;
+            &lt;h2&gt;Tilbagetrækning af samtykke:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                Hvis du har givet samtykke til at modtage henvendelser fra os med tilbud på varer og tjenester, kan du når som helst trække dette samtykke tilbage. Vi har gjort det nemt for dig at takke nej til sådanne tilbud, hver gang du modtager en henvendelse fra os. Samtykke kan også trækkes tilbage ved at kontakte kundeservice.
+            &lt;/p&gt;
+            &lt;h2&gt;Anmodning om indsigt:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                Du har ret til at få indsigt i, hvilke personoplysninger vi har registreret om dig.
+            &lt;/p&gt;
+            &lt;h2&gt;Anmodning om berigtigelse eller sletning:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Du kan også bede os berigtige fejlagtige oplysninger om dig eller slette personoplysningerne helt. Vi vil så vidt muligt imødekomme en anmodning om sletning af personoplysninger, men vi kan ikke gøre dette, såfremt der er tungtvejende grunde til ikke at slette disse, f.eks. krav om, at vi skal opbevare oplysningerne til dokumentationsbrug.&lt;/p&gt;
+            &lt;h2&gt;Dataportabilitet:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                Du kan anmode om dataportabilitet, bl.a. for personoplysninger, som er afgivet med dit samtykke, eller som har været nødvendige for indgåelse af købsaftalen.
+            &lt;/p&gt;
+            &lt;h2&gt;For at udøve dine rettigheder:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;
+                kan du kontakte os &lt;a class="simple-link" href="https://nykant.dk/home/contact"&gt;her&lt;/a&gt;. Din henvendelse vil blive besvaret hurtigst muligt og senest inden for 7 dage.
+            &lt;/p&gt;
+            &lt;p class="pushed-text"&gt;Vi beder dig bekræfte din identitet eller afgive yderligere oplysninger, før du kan håndhæve dine rettigheder over for os. Vi gør dette for at være sikre på, at vi kun giver adgang til personoplysningerne for dig - og ikke for én, som blot giver sig ud for at være dig.&lt;/p&gt;
+            &lt;h2&gt;Klage til tilsynsmyndigheden:&lt;/h2&gt;
+            &lt;p class="pushed-text"&gt;Hvis du er uenig i måden, som vi behandler dine personoplysninger på, kan du indsende en klage til Datatilsynet. Du kan finde nærmere information om din klageadgang på Datatilsynets hjemmeside: &lt;a class="simple-link" href="https://www.datatilsynet.dk"&gt;www.datatilsynet.dk&lt;/a&gt;.&lt;/p&gt;</value>
+  </data>
+</root>
